@@ -1,21 +1,15 @@
 <script lang="ts" setup>
-import { components } from '~/slices'
+import type { Post } from '~/types/content'
 
-const { client } = usePrismic()
-const route = useRoute()
-
-const { data: page } = await useAsyncData(route.params.uid.toString(), () =>
-  client.getByUID('default_page', route.params.uid.toString(), {
-    lang: 'en-eu',
-  }),
-)
+const { slug } = useRoute().params
+const { data: page } = await useAsyncData(slug.toString(), () => queryContent<Post>('/').where({ slug }).findOne())
 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Meh, this page might used to exists... but now it is gone. Nothing is forever.' })
 }
 
 useHead({
-  title: computed(() => `${page.value?.data.meta_title || ''}`),
+  title: computed(() => `${page.value?.title || ''}`),
 })
 </script>
 
@@ -25,13 +19,10 @@ useHead({
       v-if="page"
       class="mx-auto max-w-5xl grid-cols-12 gap-8 px-4 pt-12 sm:grid sm:px-6 lg:px-4"
     >
-      <div class="prismic-text col-span-7 pb-12">
-        <SliceZone
-          wrapper="article"
-          :slices="page?.data.slices as any"
-          :components="components"
-        />
-      </div>
+      <ContentRendererMarkdown
+        :value="page"
+        class="prismic-text col-span-7 pb-12 prose"
+      />
     </section>
   </main>
 </template>

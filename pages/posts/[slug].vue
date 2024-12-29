@@ -1,22 +1,18 @@
 <script lang="ts" setup>
-import { usePrismic, useRoute, useAsyncData, computed, useHead } from '#imports'
 import AppSkeleton from '~/components/AppSkeleton.vue'
 import { MetaTagKeys } from '~/types/metaTagKeys'
-import { components } from '~/slices'
+import type { Post } from '~/types/content'
 
-const { client, asText } = usePrismic()
-const route = useRoute()
+const { slug } = useRoute().params
 
-const { data: post, pending } = useAsyncData(route.params.uid.toString(), () =>
-  client.getByUID('blog-post', route.params.uid.toString(), { lang: 'en-eu' }),
-)
+const { data: post, status } = await useAsyncData(slug.toString(), () => queryContent<Post>('posts').where({ slug }).findOne())
 
 useHead({
-  title: computed(() => post.value?.data.meta_title || asText(post.value?.data.headline)),
+  title: computed(() => post.value!.seo_title || post.value!.title),
   meta: [
     {
       name: MetaTagKeys.DESCRIPTION,
-      content: computed(() => post.value?.data.meta_description || asText(post.value?.data.description)),
+      content: computed(() => post.value!.seo_description || post.value!.description),
     },
     {
       hid: MetaTagKeys.OG_TYPE,
@@ -26,14 +22,14 @@ useHead({
     {
       hid: MetaTagKeys.OG_DESCRIPTION,
       property: MetaTagKeys.OG_DESCRIPTION,
-      content: computed(() => post.value?.data.meta_description || asText(post.value?.data.description)),
+      content: computed(() => post.value!.seo_description || post.value!.description),
     },
   ],
 })
 
 defineOgImageComponent('DefaultPage', {
-  title: computed(() => post.value?.data.meta_title || asText(post.value?.data.headline)),
-  description: computed(() => post.value?.data.meta_description || asText(post.value?.data.description)),
+  title: computed(() => post.value!.seo_title || post.value!.title),
+  description: computed(() => post.value!.seo_description || post.value!.description),
 })
 
 const blocks = computed(() => {
@@ -48,7 +44,7 @@ const blocks = computed(() => {
         class="mx-auto w-full max-w-5xl gap-8 px-4 pb-12 md:grid md:auto-rows-max md:grid-cols-12 md:px-6"
       >
         <div
-          v-if="pending"
+          v-if="status === 'pending'"
           class="col-span-12 pt-16 md:col-span-10 lg:col-span-10"
         >
           <AppSkeleton
@@ -74,13 +70,11 @@ const blocks = computed(() => {
           <h1
             class="col-span-12 pt-16 text-4xl font-bold leading-tight text-black dark:text-slate-dark-12 sm:text-6xl md:col-span-10 lg:col-span-8"
           >
-            {{ asText(post.data.headline) }}
+            {{ post.title }}
           </h1>
-          <SliceZone
-            wrapper="main"
-            class="col-span-12 md:col-span-10 lg:col-span-8"
-            :slices="post?.data.body as any"
-            :components="components"
+          <ContentRendererMarkdown
+            class="col-span-12 md:col-span-10 lg:col-span-8 prose dark:prose-invert dark:prose-pre:bg-gray-dark-3 prose-pre:bg-gray-3"
+            :value="post"
           />
         </template>
       </section>
