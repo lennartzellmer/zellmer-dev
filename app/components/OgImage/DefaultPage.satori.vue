@@ -52,12 +52,16 @@ withDefaults(defineProps<{
     <div class="h-full w-full flex justify-between relative">
       <div class="flex flex-row justify-between items-center h-full">
         <div class="flex flex-col w-full max-w-[65%]">
-          <h1 class="m-0 font-bold mb-[30px] text-[75px] leading-[1.2]">
+          <h1
+            class="m-0 font-bold mb-[30px] text-[64px] leading-[1.2]"
+            style="display: block; line-clamp: 3;"
+          >
             {{ title }}
           </h1>
           <p
             v-if="description"
-            class="m-0 text-[35px] leading-[1.2] text-slate-11"
+            class="m-0 text-[32px] leading-[1.3] text-slate-11"
+            style="display: block; line-clamp: 4;"
           >
             {{ description }}
           </p>

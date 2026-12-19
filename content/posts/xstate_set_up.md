@@ -1,8 +1,8 @@
 ---
 title: Get the gears clicking - XState & Vue
-description: Building state machines is exciting, and with `xstate/vue`, you can bring them to life as reactive objects in Vue. It’s a powerful combination, but beginners might encounter a few quirks and challenges along the way.  This guide will walk you through the basics, help you avoid common pitfalls, and show you how to make your state machines truly shine in your Vue applications!
+description: Building state machines is exciting, and with xstate/vue, you can bring them to life as reactive objects in Vue. It’s a powerful combination, but beginners might encounter a few quirks and challenges along the way.  This guide will walk you through the basics, help you avoid common pitfalls, and show you how to make your state machines truly shine in your Vue applications!
 seo_title: Get the gears clicking - XState & Vue
-seo_description: Building state machines is exciting, and with `xstate/vue`, you can bring them to life as reactive objects in Vue. It’s a powerful combination, but beginners might encounter a few quirks and challenges along the way.  This guide will walk you through the basics, help you avoid common pitfalls, and show you how to make your state machines truly shine in your Vue applications!
+seo_description: "Bring state machines to life as reactive objects in Vue. A guide to the basics of XState and Vue, including common pitfalls and how to avoid them."
 thumbnail: /posts/blogpost_xstate_2.jpeg
 slug: mesh-like-grears-combining-xstate-and-vue
 ---

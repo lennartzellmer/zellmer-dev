@@ -15,7 +15,7 @@ useHead({
       content: 'Product, Blog, Design, Development, Maker',
     },
     {
-      property: MetaTagKeys.OG_TITLE,
+      property: MetaTagKeys.OG_SITE_NAME,
       content: 'Zellmer.dev',
     },
     {
@@ -24,7 +24,7 @@ useHead({
     },
     {
       property: MetaTagKeys.OG_LOCALE,
-      content: 'de-de',
+      content: 'en_US',
     },
     {
       property: MetaTagKeys.OG_TYPE,
@@ -53,11 +53,6 @@ useHead({
   htmlAttrs: {
     lang: 'en',
   },
-})
-
-defineOgImage('DefaultPage', {
-  title: 'Zellmer.dev',
-  description: 'Lennart here. Sharing thoughts and concepts around Product, Design and Development.',
 })
 </script>
 

@@ -1,34 +1,18 @@
 <script lang="ts" setup>
-import { MetaTagKeys } from '~/types/metaTagKeys'
-
 const { slug } = useRoute().params
 
 const { data: post, status } = await useAsyncData(slug!.toString(), () => queryCollection('posts')
   .where('slug', '=', slug)
   .first())
 
-useHead({
-  title: computed(() => post.value!.seo_title || post.value!.title),
-  meta: [
-    {
-      name: MetaTagKeys.DESCRIPTION,
-      content: computed(() => post.value!.seo_description || post.value!.description),
-    },
-    {
-      property: MetaTagKeys.OG_TYPE,
-      content: 'article',
-    },
-    {
-      property: MetaTagKeys.OG_DESCRIPTION,
-      content: computed(() => post.value!.seo_description || post.value!.description),
-    },
-  ],
-})
-
-defineOgImage('DefaultPage', {
-  title: computed(() => post.value!.seo_title || post.value!.title),
-  description: computed(() => post.value!.seo_description || post.value!.description),
-})
+if (post.value) {
+  usePageSeo({
+    title: post.value.seo_title || post.value.title,
+    socialTitle: post.value.title,
+    description: post.value.seo_description || post.value.description,
+    type: 'article',
+  })
+}
 
 const blocks = computed(() => {
   return [4, 5, 2, 6, 7]
