@@ -15,6 +15,7 @@
     "@nuxt/content": "3.17.0",
     "@nuxt/fonts": "1.2.2",
     "@nuxt/icon": "2.6.5",
+    "@nuxtjs/sitemap": "9.4.1",
     "@vueuse/nuxt": "15.1.0",
     "better-sqlite3": "13.2.0",
     "nuxt": "4.7.1",

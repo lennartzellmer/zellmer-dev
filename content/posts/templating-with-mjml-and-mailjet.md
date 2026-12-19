@@ -2,7 +2,7 @@
 title: "Templating with MJML and MailJet"
 description: "Let's be honest... MailJet is a bad service. I had hoped it would get better after Mailgun bought Mailjet a few years ago. I was disappointed. MailJet's service is incredibly inconvenient to use, but it's cheap... so it shows. However, there is one thing I really like about MailJet and that is their template language MJML. Let's discover its undocumented features!"
 seo_title: "Templating with MJML and MailJet"
-seo_description: "Let's be honest... MailJet is a bad service. I had hoped it would get better after Mailgun bought Mailjet a few years ago. I was disappointed. MailJet's service is incredibly inconvenient to use, but it's cheap... so it shows. However, there is one thing I really like about MailJet and that is their template language MJML. Let's discover its undocumented features!"
+seo_description: "MailJet is inconvenient but cheap, and its template language MJML is great. Discover the undocumented features of templating with MJML and MailJet."
 thumbnail: /posts/blogpost_mjml.jpeg
 slug: templating-with-mjml-and-mailjet
 ---

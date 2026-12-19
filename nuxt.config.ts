@@ -32,6 +32,7 @@ export default defineNuxtConfig({
     '@nuxt/fonts',
     '@nuxtjs/color-mode',
     'nuxt-og-image',
+    '@nuxtjs/sitemap',
     '@nuxt/content',
     'reka-ui/nuxt',
     '@vueuse/nuxt',
@@ -41,7 +42,7 @@ export default defineNuxtConfig({
   },
   css: ['~/assets/css/main.css'],
   site: {
-    // production URL for OG Image generation
+    // production URL for canonical links, the sitemap and OG images
     url: 'https://lennart.zellmer.dev',
   },
   colorMode: {

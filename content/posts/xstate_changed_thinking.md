@@ -1,8 +1,8 @@
 ---
 title: XState changed how I think applications
-description: I first heard about state machines in December 2019 during episode 206 of *Syntax*, a podcast about web development. The concept immediately captivated me—the idea of having an explicit state to rely on was fascinating. But state machines are so much more than that. Let me explain.
+description: I first heard about state machines in December 2019 during episode 206 of Syntax, a podcast about web development. The concept immediately captivated me—the idea of having an explicit state to rely on was fascinating. But state machines are so much more than that. Let me explain.
 seo_title: XState changed how I think applications
-seo_description: I first heard about state machines in December 2019 during episode 206 of *Syntax*, a podcast about web development. The concept immediately captivated me—the idea of having an explicit state to rely on was fascinating. But state machines are so much more than that. Let me explain.
+seo_description: "State machines are about much more than explicit state. How working with XState changed the way I think about building applications."
 thumbnail: /posts/blogpost_xstate.jpeg
 slug: x-state-changed-how-i-think-applications
 ---

@@ -3,8 +3,10 @@ import AppSocialLinks from '~/components/AppSocialLinks.vue'
 
 const { data, status } = await useAsyncData('about_data', () => queryCollection('root').first())
 
-useHead({
-  title: computed(() => `${data.value?.title || ''}`),
+usePageSeo({
+  title: 'About',
+  socialTitle: 'About Lennart',
+  description: 'Lennart Zellmer is a Senior Product Manager at elvah, proud dad of three, tech enthusiast and Master of Science.',
 })
 </script>
 
@@ -16,9 +18,7 @@ useHead({
           <div class="lg:order-first lg:row-span-2">
             <h1 class="text-4xl font-bold tracking-tight text-slate-12 dark:text-slate-dark-12 sm:text-5xl">
               {{ data.title }}
-            </h1>
-            <h1 class="text-4xl font-bold tracking-tight text-slate-10 dark:text-slate-dark-12 sm:text-5xl">
-              {{ data.description }}
+              <span class="block text-slate-10 dark:text-slate-dark-12">{{ data.description }}</span>
             </h1>
             <ContentRenderer
               :value="data"
