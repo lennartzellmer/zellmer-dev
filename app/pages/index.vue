@@ -1,17 +1,7 @@
 <script setup lang="ts">
-useHead({
+usePageSeo({
   title: 'Hi, Lennart here!',
-  meta: [
-    {
-      name: 'description',
-      content: 'Sharing thoughts and concepts around Product, Design and Development.',
-    },
-  ],
-})
-
-defineOgImage('DefaultPage', {
-  title: 'Hi, Lennart here!',
-  description: 'Sharing thoughts and concepts around Product, Design and Development.',
+  description: 'Lennart Zellmer builds products and shares thoughts and concepts around Product, Design and Development.',
 })
 </script>
 
