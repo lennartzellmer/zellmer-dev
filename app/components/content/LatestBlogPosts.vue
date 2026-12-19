@@ -41,13 +41,13 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
     </ul>
     <nav>
       <NuxtLink
-        class="group flex cursor-pointer flex-row items-center py-8 focus:outline-none"
+        class="group flex cursor-pointer flex-row items-center py-8 focus:outline-hidden"
         to="/articles"
       >
         <div
           v-for="post in postsMore"
           :key="post.id"
-          class="relative z-20 -mr-6 flex h-auto w-12 shrink-0 overflow-hidden rounded-xl bg-slate-6 shadow-md ring ring-slate-1 transition-all dark:bg-slate-dark-6 dark:ring-slate-dark-4 sm:-mr-8 sm:w-16 sm:group-hover:-mr-7"
+          class="relative z-20 -mr-6 flex h-auto w-12 shrink-0 overflow-hidden rounded-xl bg-slate-6 shadow-md ring-3 ring-slate-1 transition-all dark:bg-slate-dark-6 dark:ring-slate-dark-4 sm:-mr-8 sm:w-16 sm:group-hover:-mr-7"
         >
           <NuxtPicture
             :imgix-params="{ fit: 'crop', h: 64, w: 64 }"

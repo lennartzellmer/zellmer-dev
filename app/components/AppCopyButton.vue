@@ -11,7 +11,7 @@ const { copy, copied, isSupported } = useClipboard()
 <template>
   <div v-if="isSupported">
     <button
-      class=" border-slate-dark-7 bg-slate-dark-5 text-slate-dark-11 hover:text-slate-dark-12 rounded border size-10 hover:bg-slate-dark-6 transition-colors"
+      class=" border-slate-dark-7 bg-slate-dark-5 text-slate-dark-11 hover:text-slate-dark-12 rounded-sm border size-10 hover:bg-slate-dark-6 transition-colors"
       @click="copy(textToCopy)"
     >
       <span v-if="!copied">

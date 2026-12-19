@@ -66,17 +66,3 @@ useHead({
     </div>
   </section>
 </template>
-
-<style lang="scss">
-.prismic-text-dark {
-  h3 {
-    @apply mb-3 text-5xl font-bold text-slate-12 dark:text-slate-dark-12;
-  }
-  p {
-    @apply pt-6 text-base leading-relaxed text-slate-11 dark:text-slate-dark-11;
-  }
-  a {
-    @apply font-mono leading-relaxed text-slate-12 hover:text-slate-11 dark:text-slate-dark-11 dark:hover:text-slate-dark-10;
-  }
-}
-</style>

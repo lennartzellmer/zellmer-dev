@@ -25,7 +25,7 @@ useHead({
   ],
 })
 
-defineOgImageComponent('DefaultPage', {
+defineOgImage('DefaultPage', {
   title: computed(() => post.value!.seo_title || post.value!.title),
   description: computed(() => post.value!.seo_description || post.value!.description),
 })
@@ -63,7 +63,7 @@ const blocks = computed(() => {
           </div>
         </div>
         <template v-if="post">
-          <h1 class="col-span-12 pt-16 text-4xl font-bold leading-tight text-black dark:text-slate-dark-12 sm:text-6xl md:col-span-10 lg:col-span-8">
+          <h1 class="col-span-12 pt-16 text-4xl font-bold leading-tight text-black dark:text-slate-dark-12 sm:text-6xl sm:leading-none md:col-span-10 lg:col-span-8">
             {{ post.title }}
           </h1>
           <ContentRenderer
@@ -86,7 +86,7 @@ const blocks = computed(() => {
   </div>
 </template>
 
-<style lang="scss">
+<style>
 .BlogPost__picture {
   width: 100%;
   height: 100%;

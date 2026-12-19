@@ -31,17 +31,13 @@ function formatRadixColors() {
   return colors
 }
 
-export default <Partial<Config>>{
+export default {
   darkMode: 'class',
-  safelist: ['line-through'],
   theme: {
     extend: {
       fontFamily: {
         sans: ['Geist'],
         mono: ['Lilex'],
-      },
-      screens: {
-        xs: '345px',
       },
       colors: formatRadixColors(),
       boxShadow: {
@@ -53,4 +49,4 @@ export default <Partial<Config>>{
   plugins: [
     tailwindTypography({ className: 'prose', target: 'modern' }),
   ],
-}
+} satisfies Partial<Config>
