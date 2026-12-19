@@ -21,7 +21,7 @@
 </template>
 
 <script lang="ts" setup>
-import anime from 'animejs'
+import { animate, spring } from 'animejs'
 import blobshape from 'blobshape'
 
 const RANDOM_CLASS = 'animate-c17016f9-0143-40f0-9d35-3689e956020c'
@@ -36,10 +36,9 @@ const getSvgPath = () =>
 
 const animateNow = () => {
   const newSvgPath = getSvgPath()
-  anime({
-    targets: `#${RANDOM_CLASS}`,
-    d: [{ value: newSvgPath }],
-    easing: 'spring(1, 90, 15, 10)',
+  animate(`#${RANDOM_CLASS}`, {
+    d: newSvgPath,
+    ease: spring({ mass: 1, stiffness: 90, damping: 15, velocity: 10 }),
   })
 }
 
