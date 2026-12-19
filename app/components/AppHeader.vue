@@ -13,7 +13,7 @@ const menuItems = [
         <li>
           <NuxtLink
             v-slot="{ isActive }"
-            class="group focus:outline-none"
+            class="group focus:outline-hidden"
             to="/"
           >
             <ClientOnly fallback="span">

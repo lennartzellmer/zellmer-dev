@@ -40,7 +40,7 @@ const computedWidth = computed(() => {
   />
 </template>
 
-<style lang="scss">
+<style>
 .SkeletonBox {
   border-radius: 4px;
   display: inline-block;
@@ -56,18 +56,19 @@ const computedWidth = computed(() => {
     transform: translateX(-100%);
     background-image: linear-gradient(
       90deg,
-      rgba(#fff, 0) 0,
-      rgba(#fff, 0.2) 10%,
-      rgba(#fff, 0.4) 70%,
-      rgba(#fff, 0)
+      rgb(255 255 255 / 0) 0,
+      rgb(255 255 255 / 0.2) 10%,
+      rgb(255 255 255 / 0.4) 70%,
+      rgb(255 255 255 / 0)
     );
     animation: shimmer 2s infinite;
     content: '';
   }
-  @keyframes shimmer {
-    100% {
-      transform: translateX(100%);
-    }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
   }
 }
 </style>

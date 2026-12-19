@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import anime from 'animejs'
+import { animate as animateTarget, spring } from 'animejs'
 import blobshape from 'blobshape'
 
 defineProps<{
@@ -24,10 +24,9 @@ function animatePath() {
 }
 
 function animate(newSvgPath: string) {
-  anime({
-    targets: '#morphing-path',
-    d: [{ value: newSvgPath }],
-    easing: 'spring(1, 80, 15, 20)',
+  animateTarget('#morphing-path', {
+    d: newSvgPath,
+    ease: spring({ mass: 1, stiffness: 80, damping: 15, velocity: 20 }),
   })
 }
 </script>

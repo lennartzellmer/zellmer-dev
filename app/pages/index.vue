@@ -9,7 +9,7 @@ useHead({
   ],
 })
 
-defineOgImageComponent('DefaultPage', {
+defineOgImage('DefaultPage', {
   title: 'Hi, Lennart here!',
   description: 'Sharing thoughts and concepts around Product, Design and Development.',
 })
