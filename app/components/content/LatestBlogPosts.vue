@@ -63,7 +63,7 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
           <p>See more posts</p>
           <Icon
             name="ph:caret-right-bold"
-            class="h-auto w-4"
+            class="size-4"
           />
         </span>
       </NuxtLink>
