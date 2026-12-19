@@ -9,9 +9,12 @@ if (error.value) {
   throw createError({ statusCode: 404, statusMessage: 'Meh, this page might used to exists... but now it is gone. Nothing is forever.' })
 }
 
-useHead({
-  title: computed(() => `${page.value?.title || ''}`),
-})
+if (page.value) {
+  usePageSeo({
+    title: page.value.title,
+    description: page.value.description,
+  })
+}
 </script>
 
 <template>

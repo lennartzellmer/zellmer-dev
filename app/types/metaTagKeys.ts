@@ -4,6 +4,7 @@ export enum MetaTagKeys {
   OG_TITLE = 'og:title',
   OG_DESCRIPTION = 'og:description',
   OG_IMAGE = 'og:image',
+  OG_SITE_NAME = 'og:site_name',
   OG_LOCALE = 'og:locale',
   OG_TYPE = 'og:type',
   TWITTER_CARD = 'twitter:card',

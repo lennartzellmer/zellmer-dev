@@ -1,8 +1,8 @@
 ---
 title: "Imprint"
-description: "Legal info."
+description: "Legal notice and contact details for zellmer.dev, the personal site of Lennart Zellmer."
 seo_title: "Imprint"
-seo_description: "Legal info."
+seo_description: "Legal notice and contact details for zellmer.dev, the personal site of Lennart Zellmer."
 slug: imprint
 ---
 

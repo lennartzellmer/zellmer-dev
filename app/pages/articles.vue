@@ -1,6 +1,7 @@
 <script lang="ts" setup>
-useHead({
+usePageSeo({
   title: 'Articles',
+  description: 'Long-form thoughts by Lennart Zellmer on programming, state machines, design systems and product development.',
 })
 
 const { data: posts, status } = await useAsyncData('all-blog-posts', () => queryCollection('posts').all())

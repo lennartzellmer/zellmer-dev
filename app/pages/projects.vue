@@ -1,6 +1,7 @@
 <script lang="ts" setup>
-useHead({
+usePageSeo({
   title: 'Projects',
+  description: 'A selection of projects Lennart Zellmer is proud of, from open source modules to lamps and wall mounts.',
 })
 
 const { data: projects, status } = await useAsyncData('all-projects', () => queryCollection('projects').all())
