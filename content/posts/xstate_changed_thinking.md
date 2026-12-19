@@ -5,6 +5,9 @@ seo_title: XState changed how I think applications
 seo_description: "State machines are about much more than explicit state. How working with XState changed the way I think about building applications."
 thumbnail: /posts/blogpost_xstate.jpeg
 slug: x-state-changed-how-i-think-applications
+share:
+  headline: "Thinking in state machines"
+  tagline: "How XState changed the way I think about apps"
 ---
 
 I first heard about state machines in December 2019. It was on [episode no. 206](https://syntax.fm/show/206/state-machines-css-and-animations-with-david-k-piano) of „Syntax", a podcast about web development. The concept immediately captivated me — the idea of having an explicit state to rely on was fascinating. However, while working on my first project with XState last month, I discovered that state machines can offer so much more than just clear state management.

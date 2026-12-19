@@ -2,6 +2,10 @@
 usePageSeo({
   title: 'Articles',
   description: 'Long-form thoughts by Lennart Zellmer on programming, state machines, design systems and product development.',
+  share: {
+    headline: 'Notes on building things',
+    tagline: 'Programming, state machines, design and product',
+  },
 })
 
 const { data: posts, status } = await useAsyncData('all-blog-posts', () => queryCollection('posts').all())
