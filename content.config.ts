@@ -1,6 +1,12 @@
 import { defineContentConfig, defineCollection } from '@nuxt/content'
 import { z } from 'zod'
 
+// Copy made for the share image, see `usePageSeo` for the length limits
+const share = z.object({
+  headline: z.string(),
+  tagline: z.string(),
+})
+
 export default defineContentConfig({
   collections: {
     posts: defineCollection({
@@ -11,6 +17,7 @@ export default defineContentConfig({
         seo_title: z.string(),
         seo_description: z.string(),
         slug: z.string(),
+        share,
       }),
     }),
     pages: defineCollection({
@@ -19,6 +26,7 @@ export default defineContentConfig({
       schema: z.object({
         title: z.string(),
         slug: z.string(),
+        share,
       }),
     }),
     projects: defineCollection({
