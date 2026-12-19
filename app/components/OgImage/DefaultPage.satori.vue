@@ -9,7 +9,7 @@ withDefaults(defineProps<{
 </script>
 
 <template>
-  <div class="w-full h-full flex justify-between relative py-[60px] pt-[30px] px-[60px] bg-slate-1">
+  <div class="box-border w-full h-full flex justify-between relative py-[60px] pt-[30px] px-[60px] bg-slate-1">
     <div class="flex absolute bottom-[-40%] right-[-10%] text-green-500">
       <svg
         fill="none"
@@ -52,12 +52,12 @@ withDefaults(defineProps<{
     <div class="h-full w-full flex justify-between relative">
       <div class="flex flex-row justify-between items-center h-full">
         <div class="flex flex-col w-full max-w-[65%]">
-          <h1 class="m-0 font-bold mb-[30px] text-[75px]">
+          <h1 class="m-0 font-bold mb-[30px] text-[75px] leading-[1.2]">
             {{ title }}
           </h1>
           <p
             v-if="description"
-            class="text-[35px] text-slate-11"
+            class="m-0 text-[35px] leading-[1.2] text-slate-11"
           >
             {{ description }}
           </p>

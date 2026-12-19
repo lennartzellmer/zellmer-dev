@@ -55,7 +55,7 @@ useHead({
   },
 })
 
-defineOgImageComponent('DefaultPage', {
+defineOgImage('DefaultPage', {
   title: 'Zellmer.dev',
   description: 'Lennart here. Sharing thoughts and concepts around Product, Design and Development.',
 })

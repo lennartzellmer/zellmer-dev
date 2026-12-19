@@ -28,7 +28,9 @@ useHead({
   </main>
 </template>
 
-<style lang="scss">
+<style>
+@reference "~/assets/css/main.css";
+
 .prismic-text {
   h1 {
     @apply mb-3 mt-12 text-5xl font-bold text-slate-12 dark:text-slate-dark-12;

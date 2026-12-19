@@ -35,7 +35,7 @@ const images = [
   <section>
     <div class="mx-auto mt-20 px-4 md:mt-28 max-w-5xl">
       <div class="flex max-w-2xl flex-col">
-        <h1 class="text-3xl leading-tight dark:text-slate-dark-12 md:text-5xl text-slate-12 font-bold">
+        <h1 class="text-3xl leading-tight dark:text-slate-dark-12 md:text-5xl md:leading-none text-slate-12 font-bold">
           Product Builder and Tinkerer
         </h1>
         <h2 class="mt-6 text-base leading-7 text-slate-11 dark:text-slate-dark-11">
