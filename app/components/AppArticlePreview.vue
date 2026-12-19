@@ -36,7 +36,7 @@ interface Props {
         <p>Read article</p>
         <Icon
           name="ph:caret-right-bold"
-          class="h-auto w-4"
+          class="size-4"
         />
       </div>
     </article>
