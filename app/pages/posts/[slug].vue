@@ -11,6 +11,7 @@ if (post.value) {
     socialTitle: post.value.title,
     description: post.value.seo_description || post.value.description,
     type: 'article',
+    share: post.value.share,
   })
 }
 

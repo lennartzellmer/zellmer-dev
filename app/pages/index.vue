@@ -2,6 +2,10 @@
 usePageSeo({
   title: 'Hi, Lennart here!',
   description: 'Lennart Zellmer builds products and shares thoughts and concepts around Product, Design and Development.',
+  share: {
+    headline: 'Product builder and tinkerer',
+    tagline: 'Ideas on product, design and development',
+  },
 })
 </script>
 

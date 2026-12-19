@@ -5,6 +5,9 @@ seo_title: "How to integrate Tailwind's and Radix's color systems using an easy 
 seo_description: "Radix colors are a versatile color system made for React and vanilla JS. Learn how to use them in Tailwind CSS projects with a small mapping function."
 thumbnail: /posts/blogpost_radix.jpeg
 slug: radix-colours-in-tailwind
+share:
+  headline: "Radix Colors, meet Tailwind"
+  tagline: "Two color systems, one small mapping function"
 ---
 
 Normally, the colors from the Radix package cannot be used directly in Tailwind. The object that Radix provides does not match the tailwind logic of colors. However, with a bit of javascript and mapping of the two systems, they can be combined beautifully.
