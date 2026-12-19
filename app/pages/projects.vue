@@ -2,6 +2,10 @@
 usePageSeo({
   title: 'Projects',
   description: 'A selection of projects Lennart Zellmer is proud of, from open source modules to lamps and wall mounts.',
+  share: {
+    headline: 'Things I’m proud of',
+    tagline: 'Open source, 3D prints, films and a thunderstorm lamp',
+  },
 })
 
 const { data: projects, status } = await useAsyncData('all-projects', () => queryCollection('projects').all())

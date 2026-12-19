@@ -13,6 +13,7 @@ if (page.value) {
   usePageSeo({
     title: page.value.title,
     description: page.value.description,
+    share: page.value.share,
   })
 }
 </script>

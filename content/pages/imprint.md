@@ -4,6 +4,9 @@ description: "Legal notice and contact details for zellmer.dev, the personal sit
 seo_title: "Imprint"
 seo_description: "Legal notice and contact details for zellmer.dev, the personal site of Lennart Zellmer."
 slug: imprint
+share:
+  headline: "Imprint"
+  tagline: "Legal notice and contact details"
 ---
 
 # Impressum

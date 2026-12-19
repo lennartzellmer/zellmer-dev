@@ -7,6 +7,10 @@ usePageSeo({
   title: 'About',
   socialTitle: 'About Lennart',
   description: 'Lennart Zellmer is a Senior Product Manager at elvah, proud dad of three, tech enthusiast and Master of Science.',
+  share: {
+    headline: 'Hi, I’m Lennart',
+    tagline: 'Senior Product Manager, dad of three, tinkerer at heart',
+  },
 })
 </script>
 

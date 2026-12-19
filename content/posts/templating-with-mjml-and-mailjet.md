@@ -5,6 +5,9 @@ seo_title: "Templating with MJML and MailJet"
 seo_description: "MailJet is inconvenient but cheap, and its template language MJML is great. Discover the undocumented features of templating with MJML and MailJet."
 thumbnail: /posts/blogpost_mjml.jpeg
 slug: templating-with-mjml-and-mailjet
+share:
+  headline: "MJML’s hidden features"
+  tagline: "What MailJet’s docs don’t tell you about its template language"
 ---
 
 Let's be honest... [MailJet](https://www.mailjet.com/) is a terrible service. I had hoped it would improve after Mailgun bought MailJet a few years ago, but I was disappointed.
