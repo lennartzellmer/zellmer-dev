@@ -21,7 +21,7 @@ interface Props {
         height="250"
         width="250"
         class="flex w-full object-cover transition-all group-hover:brightness-100 dark:brightness-90"
-        :img-attrs="{ class: 'object-cover' }"
+        :img-attrs="{ class: 'absolute inset-0 size-full object-cover' }"
         sizes="xs:150px sm:250px lg:400px"
       />
     </div>
