@@ -10,7 +10,8 @@ interface PageSeo {
   description: string
   /** Title shown below the share image. Defaults to `title`. */
   socialTitle?: string
-  type?: 'website' | 'article'
+  /** Marks the page as an article. */
+  publishedAt?: string
   share?: ShareCard
 }
 
@@ -21,7 +22,7 @@ const MAX_TAGLINE = 70
 /**
  * Sets title, description, canonical URL, social tags and the share image of a page.
  */
-export function usePageSeo({ title, description, socialTitle = title, type = 'website', share }: PageSeo) {
+export function usePageSeo({ title, description, socialTitle = title, publishedAt, share }: PageSeo) {
   const { path } = useRoute()
   const { url: siteUrl } = useSiteConfig()
   const canonical = new URL(path === '/' ? path : path.replace(/\/+$/, ''), siteUrl).href
@@ -45,9 +46,31 @@ export function usePageSeo({ title, description, socialTitle = title, type = 'we
     description,
     ogTitle: socialTitle,
     ogDescription: description,
-    ogType: type,
+    ogType: publishedAt ? 'article' : 'website',
     ogUrl: canonical,
+    articlePublishedTime: publishedAt,
   })
+
+  if (publishedAt) {
+    useHead({
+      script: [{
+        type: 'application/ld+json',
+        innerHTML: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'BlogPosting',
+          'headline': socialTitle,
+          description,
+          'datePublished': publishedAt.slice(0, 10),
+          'url': canonical,
+          'author': {
+            '@type': 'Person',
+            'name': 'Lennart Zellmer',
+            'url': new URL('/about', siteUrl).href,
+          },
+        }),
+      }],
+    })
+  }
 
   const card = share ?? { headline: socialTitle, tagline: description }
   defineOgImage('ShareCard', { ...card }, { alt: `${card.headline}. ${card.tagline}` })

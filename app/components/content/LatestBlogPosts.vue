@@ -7,7 +7,10 @@ const { data: posts } = await useAsyncData(() => queryCollection('posts')
     'slug',
     'description',
     'thumbnail',
+    'date',
   )
+  .order('date', 'DESC')
+  .order('stem', 'ASC')
   .limit(3)
   .all(),
 )
@@ -17,6 +20,8 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
     'id',
     'thumbnail',
   )
+  .order('date', 'DESC')
+  .order('stem', 'ASC')
   .limit(3)
   .skip(3)
   .all(),
@@ -36,12 +41,13 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
           :description="post.description"
           :slug="post.slug"
           :thumbnail="post.thumbnail"
+          :date="post.date"
         />
       </li>
     </ul>
     <nav>
       <NuxtLink
-        class="group flex cursor-pointer flex-row items-center py-8 focus:outline-hidden"
+        class="group flex cursor-pointer flex-row items-center py-8"
         to="/articles"
       >
         <div
@@ -50,6 +56,7 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
           class="relative z-20 -mr-6 flex h-auto w-12 shrink-0 overflow-hidden rounded-xl bg-slate-6 shadow-md ring-3 ring-slate-1 transition-all dark:bg-slate-dark-6 dark:ring-slate-dark-4 sm:-mr-8 sm:w-16 sm:group-hover:-mr-7"
         >
           <NuxtPicture
+            alt=""
             :src="post.thumbnail"
             :img-attrs="{ class: 'object-cover' }"
             class="flex w-full object-cover"
@@ -58,7 +65,7 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
             sizes="64px"
           />
         </div>
-        <span class="ml-8 flex items-center space-x-1 rounded-lg px-3 py-3 text-green-500 group-hover:bg-slate-3 dark:group-hover:bg-slate-dark-1 sm:ml-12 sm:px-4">
+        <span class="ml-8 flex items-center space-x-1 rounded-lg px-3 py-3 text-green-700 dark:text-green-500 group-hover:bg-slate-3 dark:group-hover:bg-slate-dark-1 sm:ml-12 sm:px-4">
           <p>See more posts</p>
           <Icon
             name="ph:caret-right-bold"

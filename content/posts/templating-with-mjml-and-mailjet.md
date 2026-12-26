@@ -5,6 +5,7 @@ seo_title: "Templating with MJML and MailJet"
 seo_description: "MailJet is inconvenient but cheap, and its template language MJML is great. Discover the undocumented features of templating with MJML and MailJet."
 thumbnail: /posts/blogpost_mjml.jpeg
 slug: templating-with-mjml-and-mailjet
+date: 2025-01-03
 share:
   headline: "MJML’s hidden features"
   tagline: "What MailJet’s docs don’t tell you about its template language"
@@ -76,7 +77,7 @@ This is how it works:
 {{ FormatDateTimeTZ("[dd.mm](dd.mm).yyyy", ToDate(var:endDate), "+03:00") }}
 ```
 
-![](/posts/blogpost_mjml_example_1.png)
+![FormatDateTime and FormatDateTimeTZ with each argument explained: date format, conversion from EPOCH seconds and timezone offset](/posts/blogpost_mjml_example_1.png)
 
 ### Format currency units
 
@@ -84,7 +85,7 @@ This is how it works:
 {{ FormatNumberLocale("#,##0.00", var:amount/100, "de_DE") }}&#8239;€
 ```
 
-![](/posts/blogpost_mjml_example_2.png)
+![FormatNumberLocale with each argument explained: number format with two decimals, amount in cents and locale](/posts/blogpost_mjml_example_2.png)
 
 Conclusion
 ----------

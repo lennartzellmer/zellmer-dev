@@ -30,11 +30,11 @@ onMounted(() => {
 })
 
 const images = [
-  '/header_2.jpeg',
-  '/header_3.jpeg',
-  '/header_5.png',
-  '/header_4.jpeg',
-  '/header_1.jpeg',
+  { src: '/header_2.jpeg', alt: '3D scan of Lennart on a computer screen' },
+  { src: '/header_3.jpeg', alt: 'Workbench with circuit boards, cables, pliers and a soldering station' },
+  { src: '/header_5.png', alt: 'Lennart smiling into a mirror in a workshop' },
+  { src: '/header_4.jpeg', alt: 'Hand holding a replica portal gun with a glowing green tube at an outdoor bar' },
+  { src: '/header_1.jpeg', alt: 'Two people in a home workshop full of tools and electronics' },
 ]
 </script>
 
@@ -45,9 +45,9 @@ const images = [
         <h1 class="text-3xl leading-tight dark:text-slate-dark-12 md:text-5xl md:leading-none text-slate-12 font-bold">
           Product Builder and Tinkerer
         </h1>
-        <h2 class="mt-6 text-base leading-7 text-slate-11 dark:text-slate-dark-11">
-          I am Lennart. A product owner, father of three, master of science, geek, tech enthusiast, programmer, tinkerer and creator. I have been working at elvah for {{ yearsAtElvah }} years now making EV charging effortless.
-        </h2>
+        <p class="mt-6 text-base leading-7 text-slate-11 dark:text-slate-dark-11">
+          I am Lennart. A senior product manager, father of three, master of science, geek, tech enthusiast, programmer, tinkerer and creator. I have been working at elvah for {{ yearsAtElvah }} years now making EV charging effortless.
+        </p>
         <AppSocialLinks class="mt-4" />
       </div>
     </div>
@@ -60,8 +60,8 @@ const images = [
           class="relative flex aspect-[9/10] shadow-putiful-close duration-300 ring-4 ring-white/20 dark:ring-white/5 transition-all hover:shadow-putiful w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 object-cover dark:bg-zinc-800 sm:w-72 sm:rounded-2xl"
         >
           <NuxtPicture
-            alt="Portrait Lennart"
-            :src="image"
+            :alt="image.alt"
+            :src="image.src"
             height="330"
             width="300"
             :img-attrs="{ class: 'absolute inset-0 size-full object-cover' }"

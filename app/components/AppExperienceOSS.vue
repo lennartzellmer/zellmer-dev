@@ -33,7 +33,7 @@ const work = [
           <p class=" font-semibold text-slate-12 leading-tight dark:text-slate-dark-12">
             {{ entry.project }}
           </p>
-          <span class="text-sm text-slate-10 dark:text-slate-dark-11">{{ entry.description }}</span>
+          <span class="text-sm text-slate-11 dark:text-slate-dark-11">{{ entry.description }}</span>
         </div>
       </nuxtlink>
     </div>

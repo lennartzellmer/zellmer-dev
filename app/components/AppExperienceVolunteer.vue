@@ -34,7 +34,7 @@ const voluneerWork = [
         <div class="absolute -inset-3 bg-slate-3 dark:bg-slate-dark-3 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity z-0" />
         <NuxtImg
           :src="entry.logoUrl"
-          alt="Company Logo"
+          alt=""
           class="z-10 mt-2 size-10 w-auto object-cover rounded-full ring-4 ring-white/70 dark:ring-slate-12 shadow-lg"
           width="150"
           height="150"
@@ -43,7 +43,7 @@ const voluneerWork = [
           <p class=" font-semibold text-slate-12 leading-tight dark:text-slate-dark-12">
             {{ entry.position }}
           </p>
-          <span class="text-sm text-slate-10 dark:text-slate-dark-11">{{ entry.company }}</span>
+          <span class="text-sm text-slate-11 dark:text-slate-dark-11">{{ entry.company }}</span>
         </div>
       </NuxtLink>
     </div>

@@ -46,6 +46,7 @@ useHead({
   link: [
     { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
     { rel: 'icon', type: 'image/png', href: '/favicon.png' },
+    { rel: 'alternate', type: 'application/rss+xml', title: 'Zellmer.dev', href: '/rss.xml' },
   ],
   bodyAttrs: {
     class: 'bg-black overflow-x-hidden',

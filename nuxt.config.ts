@@ -54,6 +54,11 @@ export default defineNuxtConfig({
     },
   },
   compatibilityDate: '2026-01-03',
+  nitro: {
+    prerender: {
+      routes: ['/rss.xml'],
+    },
+  },
   vite: {
     plugins: [cssSourcemapCompat(), tailwindcss()],
   },

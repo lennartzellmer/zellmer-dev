@@ -12,7 +12,7 @@ const { data: projects, status } = await useAsyncData('all-projects', () => quer
 </script>
 
 <template>
-  <section class="mx-auto mt-8 w-full max-w-5xl px-4 sm:mt-32 lg:px-0">
+  <main class="mx-auto mt-8 w-full max-w-5xl px-4 sm:mt-32 lg:px-0">
     <header class="max-w-2xl">
       <h1 class="text-4xl font-bold tracking-tight text-slate-12 dark:text-slate-dark-12 sm:text-5xl">
         A few achievements I’m truly proud of.
@@ -38,5 +38,5 @@ const { data: projects, status } = await useAsyncData('all-projects', () => quer
         </template>
       </ul>
     </div>
-  </section>
+  </main>
 </template>

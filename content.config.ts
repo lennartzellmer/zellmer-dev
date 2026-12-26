@@ -17,6 +17,7 @@ export default defineContentConfig({
         seo_title: z.string(),
         seo_description: z.string(),
         slug: z.string(),
+        date: z.date(),
         share,
       }),
     }),

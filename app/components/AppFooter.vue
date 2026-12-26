@@ -5,16 +5,22 @@
         href="https://github.com/lennartzellmer"
         target="_blank"
         rel="noopener noreferrer"
-        class="flex items-center py-2 text-slate-11 transition hover:text-green-500 dark:text-slate-dark-11"
+        class="flex items-center py-2 text-slate-11 transition hover:text-green-700 dark:text-slate-dark-11 dark:hover:text-green-500"
       >
         <span class="text-base">Source</span>
       </a>
       <NuxtLink
         to="/imprint"
-        class="flex items-center py-2 text-slate-11 transition hover:text-green-500 dark:text-slate-dark-11"
+        class="flex items-center py-2 text-slate-11 transition hover:text-green-700 dark:text-slate-dark-11 dark:hover:text-green-500"
       >
         <span class="text-base">Imprint</span>
       </nuxtlink>
+      <a
+        href="/rss.xml"
+        class="flex items-center py-2 text-slate-11 transition hover:text-green-700 dark:text-slate-dark-11 dark:hover:text-green-500"
+      >
+        <span class="text-base">RSS</span>
+      </a>
     </nav>
     <span class=" text-slate-11 font-mono py-2">lennart.zellmer.dev</span>
   </footer>

@@ -16,7 +16,7 @@ defineProps<{
         <div class="absolute -inset-y-3 -inset-x-4 z-0 scale-95 bg-slate-3 opacity-0 transition group-hover:scale-100 group-hover:opacity-100 dark:bg-slate-dark-2 sm:-inset-x-6 sm:rounded-xl" />
         <a
           :href="project.link"
-          _blank="true"
+          target="_blank"
           rel="noopener noreferrer"
         >
           <span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl" />
@@ -29,7 +29,7 @@ defineProps<{
         {{ project.description }}
       </p>
     </div>
-    <p class="relative z-10 mt-6 flex text-sm font-medium text-slate-9 transition group-hover:text-green-500 dark:text-slate-dark-9">
+    <p class="relative z-10 mt-6 flex text-sm font-medium text-slate-11 transition group-hover:text-green-700 dark:text-slate-dark-11 dark:group-hover:text-green-500">
       <Icon
         name="ph:link"
         class="h-5 w-5 flex-none"

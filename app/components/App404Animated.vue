@@ -42,5 +42,5 @@ const animateNow = () => {
   })
 }
 
-setInterval(animateNow, 4000)
+useIntervalFn(animateNow, 4000)
 </script>

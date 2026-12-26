@@ -8,11 +8,14 @@ usePageSeo({
   },
 })
 
-const { data: posts, status } = await useAsyncData('all-blog-posts', () => queryCollection('posts').all())
+const { data: posts, status } = await useAsyncData('all-blog-posts', () => queryCollection('posts')
+  .order('date', 'DESC')
+  .order('stem', 'ASC')
+  .all())
 </script>
 
 <template>
-  <section class="mx-auto mt-16 max-w-5xl px-4 sm:mt-32 lg:px-0">
+  <main class="mx-auto mt-16 max-w-5xl px-4 sm:mt-32 lg:px-0">
     <header class="max-w-2xl">
       <h1 class="text-4xl font-bold tracking-tight text-slate-12 dark:text-slate-dark-12 sm:text-5xl">
         Sharing thoughts and concepts around Product, Design and Development.
@@ -34,6 +37,7 @@ const { data: posts, status } = await useAsyncData('all-blog-posts', () => query
             :description="post.description"
             :slug="post.slug"
             :thumbnail="post.thumbnail"
+            :date="post.date"
           />
         </li>
       </template>
@@ -47,5 +51,5 @@ const { data: posts, status } = await useAsyncData('all-blog-posts', () => query
         </li>
       </template>
     </ul>
-  </section>
+  </main>
 </template>
