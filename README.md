@@ -16,3 +16,5 @@ pnpm dev
 - `pnpm generate` – prerender the site
 - `pnpm preview` – preview the production build
 - `pnpm lint` – lint and fix files
+- `pnpm lint:check` – lint without fixing
+- `pnpm typecheck` – check types
