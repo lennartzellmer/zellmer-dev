@@ -15,7 +15,7 @@ const cvEntries = [
   {
     position: 'Developer / Product Owner',
     company: 'kreait',
-    timeframe: '2016 - 19',
+    timeframe: '2017 - 19',
     logoUrl: '/company_logos/kreait.jpg',
   },
 ] as const
@@ -38,7 +38,7 @@ const cvEntries = [
       >
         <NuxtImg
           :src="entry.logoUrl"
-          alt="Company Logo"
+          alt=""
           class="mt-2 size-10 w-auto object-cover rounded-full ring-4 ring-white/70 dark:ring-slate-12 shadow-lg"
           width="150"
           height="150"
@@ -47,7 +47,7 @@ const cvEntries = [
           <p class=" font-semibold text-slate-12 leading-tight dark:text-slate-dark-12">
             {{ entry.position }}
           </p>
-          <span class="text-sm text-slate-10 dark:text-slate-dark-11">{{ entry.company }}</span>
+          <span class="text-sm text-slate-11 dark:text-slate-dark-11">{{ entry.company }}</span>
         </div>
         <span class="text-sm whitespace-nowrap text-slate-11 dark:text-slate-dark-11">{{ entry.timeframe }}</span>
       </div>
