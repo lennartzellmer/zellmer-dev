@@ -5,15 +5,18 @@ const { data: post, status } = await useAsyncData(slug!.toString(), () => queryC
   .where('slug', '=', slug)
   .first())
 
-if (post.value) {
-  usePageSeo({
-    title: post.value.seo_title || post.value.title,
-    socialTitle: post.value.title,
-    description: post.value.seo_description || post.value.description,
-    type: 'article',
-    share: post.value.share,
-  })
+// `first()` resolves to null for unknown slugs
+if (!post.value) {
+  throw createError({ statusCode: 404, statusMessage: 'This article does not exist (anymore).', fatal: true })
 }
+
+usePageSeo({
+  title: post.value.seo_title || post.value.title,
+  socialTitle: post.value.title,
+  description: post.value.seo_description || post.value.description,
+  type: 'article',
+  share: post.value.share,
+})
 
 const blocks = computed(() => {
   return [4, 5, 2, 6, 7]

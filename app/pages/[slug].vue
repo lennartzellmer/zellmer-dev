@@ -1,21 +1,19 @@
 <script lang="ts" setup>
 const { slug } = useRoute().params
-const { data: page, error } = await useAsyncData(slug!.toString(), () => queryCollection('pages')
+const { data: page } = await useAsyncData(slug!.toString(), () => queryCollection('pages')
   .where('slug', '=', slug)
   .first())
 
-if (error.value) {
-  console.error('Error fetching page:', error)
-  throw createError({ statusCode: 404, statusMessage: 'Meh, this page might used to exists... but now it is gone. Nothing is forever.' })
+// `first()` resolves to null for unknown slugs
+if (!page.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Meh, this page might used to exists... but now it is gone. Nothing is forever.', fatal: true })
 }
 
-if (page.value) {
-  usePageSeo({
-    title: page.value.title,
-    description: page.value.description,
-    share: page.value.share,
-  })
-}
+usePageSeo({
+  title: page.value.title,
+  description: page.value.description,
+  share: page.value.share,
+})
 </script>
 
 <template>

@@ -4,13 +4,32 @@ const options = [
   { label: 'Dark', value: 'dark', icon: 'ph:moon' },
   { label: 'System', value: 'system', icon: 'ph:computer-tower' },
 ]
+
+const colorMode = useColorMode()
+
+const isOption = (value: unknown) => options.some(option => option.value === value)
+
+// Clicking the active item deselects it and emits `undefined`, which must not become the preference.
+function setPreference(value: unknown) {
+  if (isOption(value)) {
+    colorMode.preference = value as string
+  }
+}
+
+// Earlier versions stored that `undefined`, so repair it for returning visitors.
+watch(() => colorMode.preference, (preference) => {
+  if (!isOption(preference)) {
+    colorMode.preference = 'system'
+  }
+}, { immediate: true })
 </script>
 
 <template>
   <ColorScheme tag="span">
     <ToggleGroupRoot
-      v-model="$colorMode.preference"
+      :model-value="colorMode.preference"
       class="flex text-slate-11 dark:text-slate-dark-11 border-slate-5 dark:border-slate-dark-6 border-2 rounded-full overflow-hidden"
+      @update:model-value="setPreference"
     >
       <ToggleGroupItem
         v-for="option in options"
