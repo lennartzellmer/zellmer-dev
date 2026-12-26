@@ -50,13 +50,12 @@ const { data: postsMore } = await useAsyncData(() => queryCollection('posts')
           class="relative z-20 -mr-6 flex h-auto w-12 shrink-0 overflow-hidden rounded-xl bg-slate-6 shadow-md ring-3 ring-slate-1 transition-all dark:bg-slate-dark-6 dark:ring-slate-dark-4 sm:-mr-8 sm:w-16 sm:group-hover:-mr-7"
         >
           <NuxtPicture
-            :imgix-params="{ fit: 'crop', h: 64, w: 64 }"
-            :pixel-densities="[1, 2]"
             :src="post.thumbnail"
             :img-attrs="{ class: 'object-cover' }"
             class="flex w-full object-cover"
             height="64"
             width="64"
+            sizes="64px"
           />
         </div>
         <span class="ml-8 flex items-center space-x-1 rounded-lg px-3 py-3 text-green-500 group-hover:bg-slate-3 dark:group-hover:bg-slate-dark-1 sm:ml-12 sm:px-4">

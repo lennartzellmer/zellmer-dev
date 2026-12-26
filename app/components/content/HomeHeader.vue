@@ -22,6 +22,13 @@ function getYearsAtElvah(): string {
   }).format(yearsDecimal)
 }
 
+// Hydrate with the value from the build, then update it to today. Computing it
+// during hydration would not match the prerendered HTML.
+const yearsAtElvah = useState('years-at-elvah', getYearsAtElvah)
+onMounted(() => {
+  yearsAtElvah.value = getYearsAtElvah()
+})
+
 const images = [
   '/header_2.jpeg',
   '/header_3.jpeg',
@@ -39,7 +46,7 @@ const images = [
           Product Builder and Tinkerer
         </h1>
         <h2 class="mt-6 text-base leading-7 text-slate-11 dark:text-slate-dark-11">
-          I am Lennart. A product owner, father of three, master of science, geek, tech enthusiast, programmer, tinkerer and creator. I have been working at elvah for {{ getYearsAtElvah() }} years now making EV charging effortless.
+          I am Lennart. A product owner, father of three, master of science, geek, tech enthusiast, programmer, tinkerer and creator. I have been working at elvah for {{ yearsAtElvah }} years now making EV charging effortless.
         </h2>
         <AppSocialLinks class="mt-4" />
       </div>
