@@ -15,7 +15,7 @@
         :key="index"
       />
     </p>
-    <p class="relative w-full z-10 mt-6 flex text-sm font-medium text-slate-9 transition group-hover:text-green-500 dark:text-slate-dark-9">
+    <p class="relative w-full z-10 mt-6 flex text-sm font-medium text-slate-11 transition group-hover:text-green-700 dark:text-slate-dark-11 dark:group-hover:text-green-500">
       <AppSkeleton :max-width="40" />
     </p>
   </li>

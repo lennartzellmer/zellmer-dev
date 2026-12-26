@@ -47,7 +47,7 @@ usePageSeo({
   }
 
   a {
-    @apply font-mono leading-relaxed text-slate-10 underline hover:text-slate-11 dark:hover:text-slate-dark-11 dark:text-slate-dark-10;
+    @apply font-mono leading-relaxed text-slate-11 underline hover:text-slate-12 dark:hover:text-slate-dark-12 dark:text-slate-dark-11;
   }
 }
 </style>

@@ -40,7 +40,7 @@ function animate(newSvgPath: string) {
     viewBox="0 0 100 100"
     class="h-auto overflow-visible transition"
     :class="[
-      isActive ? 'text-green-500' : 'text-slate-12 dark:text-slate-dark-12',
+      isActive ? 'text-green-700 dark:text-green-500' : 'text-slate-12 dark:text-slate-dark-12',
     ]"
     @click="animatePath"
   >

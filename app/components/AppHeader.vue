@@ -13,7 +13,7 @@ const menuItems = [
         <li>
           <NuxtLink
             v-slot="{ isActive }"
-            class="group focus:outline-hidden"
+            class="group"
             to="/"
           >
             <ClientOnly fallback="span">
@@ -42,7 +42,7 @@ const menuItems = [
             <span
               :class="[
                 isActive
-                  ? 'text-green-500'
+                  ? 'text-green-700 dark:text-green-500'
                   : 'text-slate-12 dark:text-slate-dark-12',
               ]"
             >{{ menuItem.name }}</span>

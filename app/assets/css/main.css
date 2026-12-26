@@ -25,4 +25,8 @@
   ::file-selector-button {
     border-color: var(--color-gray-200, currentcolor);
   }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-green-700 dark:outline-green-500;
+  }
 }

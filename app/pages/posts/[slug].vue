@@ -14,7 +14,7 @@ usePageSeo({
   title: post.value.seo_title || post.value.title,
   socialTitle: post.value.title,
   description: post.value.seo_description || post.value.description,
-  type: 'article',
+  publishedAt: post.value.date,
   share: post.value.share,
 })
 
@@ -54,6 +54,10 @@ const blocks = computed(() => {
           <h1 class="col-span-12 pt-16 text-4xl font-bold leading-tight text-black dark:text-slate-dark-12 sm:text-6xl sm:leading-none md:col-span-10 lg:col-span-8">
             {{ post.title }}
           </h1>
+          <time
+            :datetime="post.date.slice(0, 10)"
+            class="col-span-12 mt-4 block font-mono text-sm text-slate-11 dark:text-slate-dark-11 md:mt-0"
+          >{{ formatDate(post.date) }}</time>
           <ContentRenderer
             class="col-span-12
             md:col-span-10
