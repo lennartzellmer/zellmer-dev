@@ -6,10 +6,10 @@ const { data, status } = await useAsyncData('about_data', () => queryCollection(
 usePageSeo({
   title: 'About',
   socialTitle: 'About Lennart',
-  description: 'Lennart Zellmer is a Senior Product Manager at elvah, proud dad of three, tech enthusiast and Master of Science.',
+  description: 'Lennart Zellmer is a Technical Analyst at EPI (the company behind Wero), proud dad of three, tech enthusiast and Master of Science.',
   share: {
     headline: 'Hi, I’m Lennart',
-    tagline: 'Senior Product Manager, dad of three, tinkerer at heart',
+    tagline: 'Technical Analyst, dad of three, tinkerer at heart',
   },
 })
 </script>
