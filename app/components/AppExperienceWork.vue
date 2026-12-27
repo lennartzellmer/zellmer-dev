@@ -1,10 +1,16 @@
 <script setup lang="ts">
 const cvEntries = [
   {
+    position: 'Technical Analyst',
+    company: 'EPI (Wero)',
+    logoUrl: '/company_logos/wero.png',
+    timeframe: '2026 - present',
+  },
+  {
     position: 'Senior Product Manager',
     company: 'elvah',
     logoUrl: '/company_logos/elvah.jpg',
-    timeframe: '2025 - present',
+    timeframe: '2025 - 26',
   },
   {
     position: 'Developer / Senior Product Owner',
